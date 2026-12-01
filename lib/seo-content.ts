@@ -70,4 +70,13 @@ export const seoBySlug: Record<string, Seo> = {
       ar: { title: "Shorten URL: مختصر روابط مع تحليلات ورموز QR | ePortal", description: "اختصر الروابط الطويلة وأضف رمز QR لكل رابط وشاهد النقرات حسب الدولة والمدينة والجهاز والمصدر. يشمل نطاقات مخصصة وتواريخ انتهاء ومساحات عمل للفريق.", keywords: "مختصر روابط, اختصار الروابط, مولّد رمز QR, تحليلات الروابط, نطاق مخصص, Shorten URL" },
     },
   },
+  medcodex: {
+    langs: {
+      en: { title: "MedCodeX: AI Medical Coding and Policy Search | ePortal", description: "Search ICD and procedure codes in plain language, get AI-assisted suggestions with context and draft compliant physician queries faster.", keywords: "medical coding software, AI medical coding, ICD-10 code search, physician query, coding policy research, MedCodeX" },
+      ur: { title: "میڈ کوڈ ایکس: اے آئی میڈیکل کوڈنگ اور پالیسی سرچ | ای پورٹل", description: "عام زبان میں آئی سی ڈی اور پروسیجر کوڈ تلاش کریں، سیاق کے ساتھ اے آئی تجاویز پائیں اور فزیشن کوئری کے مستند مسودے تیزی سے بنائیں۔", keywords: "میڈیکل کوڈنگ سافٹ ویئر, اے آئی میڈیکل کوڈنگ, آئی سی ڈی 10 کوڈ سرچ, فزیشن کوئری, میڈ کوڈ ایکس" },
+      es: { title: "MedCodeX: codificación médica con IA y búsqueda de políticas | ePortal", description: "Busque códigos CIE y de procedimientos con lenguaje natural, reciba sugerencias con IA y contexto, y redacte consultas al médico conformes más rápido.", keywords: "software de codificación médica, codificación médica con IA, búsqueda CIE-10, consulta al médico, políticas de codificación, MedCodeX" },
+      nl: { title: "MedCodeX: medische codering met AI en beleidszoeker | ePortal", description: "Zoek ICD- en verrichtingscodes in gewone taal, krijg AI-suggesties met context en stel sneller conforme vragen aan de arts op.", keywords: "software voor medische codering, medische codering AI, ICD-10 zoeken, vraag aan arts, coderingsbeleid, MedCodeX" },
+      ar: { title: "MedCodeX: الترميز الطبي بالذكاء الاصطناعي وبحث السياسات | ePortal", description: "ابحث عن رموز التشخيص والإجراءات بلغة بسيطة، واحصل على اقتراحات بالذكاء الاصطناعي مع السياق، وأعدّ استفسارات الأطباء المطابقة للمعايير بسرعة.", keywords: "برنامج الترميز الطبي, ترميز طبي بالذكاء الاصطناعي, بحث رموز ICD-10, استفسار الطبيب, سياسات الترميز, MedCodeX" },
+    },
+  },
 };

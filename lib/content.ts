@@ -481,6 +481,31 @@ const baseSolutions: Solution[] = [
     ],
   },
   {
+    slug: "medcodex",
+    category: "health",
+    icon: "Stethoscope",
+    status: "live",
+    url: "https://proed-coder-ai-eight.vercel.app/",
+    name: { en: "MedCodeX", ur: "میڈ کوڈ ایکس" },
+    tagline: { en: "AI-powered medical coding assistant", ur: "اے آئی سے چلنے والا میڈیکل کوڈنگ اسسٹنٹ" },
+    description: {
+      en: "This AI assistant helps coding and clinical documentation teams with medical coding, policy research and compliant physician query drafting, so the right answer is found in seconds instead of hours.",
+      ur: "یہ اے آئی اسسٹنٹ کوڈنگ اور کلینیکل ڈاکومنٹیشن ٹیموں کی میڈیکل کوڈنگ، پالیسی ریسرچ اور مستند فزیشن کوئری ڈرافٹنگ میں مدد کرتا ہے، تاکہ درست جواب گھنٹوں کے بجائے سیکنڈوں میں ملے۔",
+    },
+    features: [
+      { en: "AI-assisted medical coding", ur: "اے آئی کی مدد سے میڈیکل کوڈنگ" },
+      { en: "Policy research in plain language", ur: "سادہ زبان میں پالیسی ریسرچ" },
+      { en: "Compliant physician query drafting", ur: "مستند فزیشن کوئری ڈرافٹنگ" },
+      { en: "Secure sign-in managed by administrators", ur: "ایڈمنسٹریٹرز کے زیر انتظام محفوظ سائن ان" },
+    ],
+    accent: "from-cyan-400 to-blue-600",
+    forWho: [
+      { en: "Medical coders and billing teams", ur: "میڈیکل کوڈرز اور بلنگ ٹیمیں" },
+      { en: "Clinical documentation improvement (CDI) teams", ur: "کلینیکل ڈاکومنٹیشن امپروومنٹ (سی ڈی آئی) ٹیمیں" },
+      { en: "Clinics, hospitals and staffing firms", ur: "کلینکس، اسپتال اور اسٹاف فرمیں" },
+    ],
+  },
+  {
     slug: "influnexa",
     category: "business",
     icon: "Megaphone",

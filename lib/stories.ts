@@ -332,4 +332,31 @@ export const stories: Record<string, Story> = {
       },
     ],
   },
+
+  medcodex: {
+    statement: {
+      en: "Behind every code is a patient's record and a clinician's time. MedCodeX helps teams find the right answer faster.",
+      ur: "ہر کوڈ کے پیچھے مریض کا ریکارڈ اور معالج کا وقت ہے۔ میڈ کوڈ ایکس ٹیموں کو درست جواب جلد تلاش کرنے میں مدد دیتا ہے۔",
+    },
+    before: [
+      { en: "Searching long policy documents for answers", ur: "جوابات کے لیے طویل پالیسی دستاویزات میں تلاش" },
+      { en: "Drafting physician queries from scratch", ur: "فزیشن کوئریز شروع سے لکھنا" },
+      { en: "Coding decisions that take hours", ur: "کوڈنگ کے فیصلے جن میں گھنٹے لگتے ہیں" },
+    ],
+    after: [
+      { en: "Policy research in plain language", ur: "سادہ زبان میں پالیسی ریسرچ" },
+      { en: "Compliant physician query drafts in seconds", ur: "مستند فزیشن کوئری کے مسودے سیکنڈوں میں" },
+      { en: "AI suggestions your coders review and approve", ur: "اے آئی کی تجاویز جنہیں آپ کے کوڈرز جانچ کر منظور کرتے ہیں" },
+    ],
+    faqs: [
+      {
+        q: { en: "Does the AI replace our coders?", ur: "کیا اے آئی ہمارے کوڈرز کی جگہ لے لیتا ہے؟" },
+        a: { en: "No. It assists your coding and documentation teams, who review and make the final decision.", ur: "نہیں۔ یہ آپ کی کوڈنگ اور ڈاکومنٹیشن ٹیموں کی مدد کرتا ہے، جو جائزہ لے کر آخری فیصلہ کرتی ہیں۔" },
+      },
+      {
+        q: { en: "How do users sign in?", ur: "صارفین سائن ان کیسے کرتے ہیں؟" },
+        a: { en: "Accounts are created and managed by administrators, so access stays controlled.", ur: "اکاؤنٹس ایڈمنسٹریٹرز بناتے اور سنبھالتے ہیں، اس لیے رسائی کنٹرول میں رہتی ہے۔" },
+      },
+    ],
+  },
 };
