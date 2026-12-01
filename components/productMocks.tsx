@@ -446,6 +446,41 @@ function InfluenceMock({ lang }: { lang: Lang }) {
   );
 }
 
+function FactoryMock({ lang }: { lang: Lang }) {
+  const rows: [string, string, string][] = [
+    ["INV-1042", T(lang, "Cash sale, Outlet 2", "نقد فروخت، آؤٹ لیٹ 2"), "Rs 84,500"],
+    ["INV-1043", T(lang, "Credit sale, Ahmed Traders", "ادھار فروخت، احمد ٹریڈرز"), "Rs 212,000"],
+    ["BATCH-27", T(lang, "Production batch, Factory", "پروڈکشن بیچ، فیکٹری"), "1,200 kg"],
+  ];
+  const stock: [string, number][] = [[T(lang, "Factory", "فیکٹری"), 82], [T(lang, "Outlet 1", "آؤٹ لیٹ 1"), 54], [T(lang, "Outlet 2", "آؤٹ لیٹ 2"), 31]];
+  return (
+    <Shell icons={[LayoutDashboard, FileText, Package, Wallet, Users, BarChart3]} title={T(lang, "Owner dashboard", "مالک کا ڈیش بورڈ")} sub="FactoryDesk">
+      <Kpis items={[
+        { l: T(lang, "Today's sales", "آج کی فروخت"), v: "Rs 296K", d: "+8%", icon: TrendingUp },
+        { l: T(lang, "Receivables", "وصولیاں"), v: "Rs 1.4M", icon: Wallet },
+        { l: T(lang, "Stock value", "اسٹاک کی مالیت"), v: "Rs 3.1M", icon: Package },
+        { l: T(lang, "Staff today", "آج عملہ"), v: "38", icon: Users },
+      ]} />
+      <div className="mt-3 grid gap-3 lg:grid-cols-5">
+        <Card title={T(lang, "Latest activity", "حالیہ سرگرمی")} className="lg:col-span-3">
+          <ul className="mt-2 space-y-2.5">{rows.map(([id, d, v]) => <Row key={id} lead={tile(FileText)} title={d} sub={id} right={<span className="text-[10px] font-semibold text-ink-soft">{v}</span>} />)}</ul>
+          <p className="mt-3 text-[9px] text-ink-soft">{T(lang, "Sample data for illustration", "صرف مثال کے لیے نمونہ ڈیٹا")}</p>
+        </Card>
+        <Card title={T(lang, "Stock by branch", "برانچ کے مطابق اسٹاک")} className="lg:col-span-2">
+          <ul className="mt-2 space-y-2.5">
+            {stock.map(([nm, v]) => (
+              <li key={nm} className="text-[10px]">
+                <span className="flex justify-between"><b>{nm}</b><span className="text-ink-soft">{v}%</span></span>
+                <span className="mt-1 block h-1.5 overflow-hidden rounded-full bg-mist"><motion.span initial={{ width: 0 }} whileInView={{ width: `${v}%` }} viewport={{ once: true }} transition={{ duration: 1.1, delay: 0.3 }} className="block h-full rounded-full bg-brand-600" /></span>
+              </li>
+            ))}
+          </ul>
+        </Card>
+      </div>
+    </Shell>
+  );
+}
+
 /** Branded dashboard mockup for a product slug. */
 export function ProductMock({ slug: address, lang }: { slug: string; lang: Lang }) {
   const slug = oldSlug(address); // built-in pictures are keyed by the original names
@@ -460,6 +495,7 @@ export function ProductMock({ slug: address, lang }: { slug: string; lang: Lang 
     slug === "smartinvoice" ? <InvoiceMock lang={lang} /> :
     slug === "shortenurl" ? <ShortenMock lang={lang} /> :
     slug === "influnexa" ? <InfluenceMock lang={lang} /> :
+    slug === "factorydesk" ? <FactoryMock lang={lang} /> :
     <AdminDashboardMock lang={lang} />;
   // Only real product domains are shown; the rest use an ePortal path.
   const url: Record<string, string> = { eschool: "eportal.pk/solutions/eschool", formed: "formed.fit", hayroutes: "hayroutes.com", influnexa: "influnexa.com" };

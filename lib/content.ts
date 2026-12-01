@@ -506,6 +506,78 @@ const baseSolutions: Solution[] = [
     ],
   },
   {
+    slug: "factorydesk",
+    category: "business",
+    icon: "Building2",
+    status: "new",
+    accent: "from-amber-400 to-orange-600",
+    name: { en: "FactoryDesk", ur: "فیکٹری ڈیسک", ar: "فاكتوري ديسك" },
+    tagline: {
+      en: "Sales, stock, production and payroll in one system",
+      ur: "سیلز، اسٹاک، پروڈکشن اور تنخواہ ایک ہی نظام میں",
+      ar: "المبيعات والمخزون والإنتاج والرواتب في نظام واحد",
+    },
+    description: {
+      en: "A business management system for manufacturers and their outlets. Invoice cash and credit sales, track branch-wise stock and production batches, keep party ledgers, pay staff and see profit and loss, with English and Urdu screens and a full audit trail.",
+      ur: "مینوفیکچررز اور ان کے آؤٹ لیٹس کے لیے بزنس مینجمنٹ سسٹم۔ نقد اور ادھار فروخت کے انوائس بنائیں، برانچ کے مطابق اسٹاک اور پروڈکشن بیچ دیکھیں، پارٹی لیجر رکھیں، عملے کو تنخواہ دیں اور منافع و نقصان دیکھیں۔ اردو اور انگریزی اسکرینیں اور مکمل آڈٹ ٹریل۔",
+      ar: "نظام لإدارة الأعمال للمصنّعين ومنافذ بيعهم. أصدر فواتير البيع النقدي والآجل، وتابع المخزون حسب الفرع ودفعات الإنتاج، واحتفظ بدفاتر الأطراف، وادفع رواتب الموظفين، وشاهد الأرباح والخسائر، بشاشات بالإنجليزية والأردية وسجل تدقيق كامل.",
+    },
+    features: [
+      {
+        en: "Cash and credit invoices with split cash and bank payments, plus quotations and customer orders",
+        ur: "نقد اور ادھار انوائس، نقد اور بینک کی تقسیم شدہ ادائیگی، کوٹیشن اور کسٹمر آرڈرز",
+        ar: "فواتير نقدية وآجلة مع تقسيم الدفع بين النقد والبنك، إضافة إلى عروض الأسعار وطلبات العملاء",
+      },
+      {
+        en: "Branch-wise stock, production batches and gate passes with a QR scanner app",
+        ur: "برانچ کے مطابق اسٹاک، پروڈکشن بیچ اور کیو آر اسکینر ایپ کے ساتھ گیٹ پاس",
+        ar: "مخزون حسب الفرع ودفعات إنتاج وتصاريح بوابة مع تطبيق ماسح QR",
+      },
+      {
+        en: "Chemicals sold by the bag or by the kg, with decimal quantities and their own receivables ledger",
+        ur: "کیمیکل بوری یا کلو کے حساب سے فروخت، اعشاری مقدار اور الگ وصولیوں کا لیجر",
+        ar: "مواد كيميائية تُباع بالكيس أو بالكيلو بكميات عشرية ودفتر ذمم مدينة خاص بها",
+      },
+      {
+        en: "Receivables, payables, cash and bank accounts, cheques, expenses, purchases and vendors",
+        ur: "وصولیاں، ادائیگیاں، نقد اور بینک اکاؤنٹس، چیک، اخراجات، خریداری اور وینڈرز",
+        ar: "الذمم المدينة والدائنة وحسابات النقد والبنك والشيكات والمصروفات والمشتريات والموردون",
+      },
+      {
+        en: "Monthly and weekly staff pay with attendance, advances, bonuses and printable salary sheets",
+        ur: "ماہانہ اور ہفتہ وار عملے کی تنخواہ، حاضری، ایڈوانس، بونس اور قابل پرنٹ تنخواہ شیٹس",
+        ar: "رواتب شهرية وأسبوعية مع الحضور والسلف والمكافآت وكشوف رواتب قابلة للطباعة",
+      },
+      {
+        en: "Party ledger, day book, profit and loss, stock and receivables reports, and an owner dashboard",
+        ur: "پارٹی لیجر، روزنامچہ، منافع و نقصان، اسٹاک اور وصولیوں کی رپورٹس اور مالک کا ڈیش بورڈ",
+        ar: "دفتر الأطراف ودفتر اليومية والأرباح والخسائر وتقارير المخزون والذمم ولوحة تحكم للمالك",
+      },
+      {
+        en: "Roles and per-user permissions, branch-locked users and an audit trail",
+        ur: "رولز اور ہر صارف کی اجازتیں، برانچ تک محدود صارفین اور آڈٹ ٹریل",
+        ar: "أدوار وصلاحيات لكل مستخدم ومستخدمون مقيّدون بفرع وسجل تدقيق",
+      },
+    ],
+    forWho: [
+      {
+        en: "Manufacturers with a factory and one or more outlets",
+        ur: "وہ مینوفیکچررز جن کی فیکٹری اور ایک یا زیادہ آؤٹ لیٹس ہیں",
+        ar: "المصنّعون الذين لديهم مصنع ومنفذ بيع واحد أو أكثر",
+      },
+      {
+        en: "Plastic, chemical and raw material traders who sell on credit",
+        ur: "پلاسٹک، کیمیکل اور خام مال کے تاجر جو ادھار پر فروخت کرتے ہیں",
+        ar: "تجّار البلاستيك والكيماويات والمواد الخام الذين يبيعون بالآجل",
+      },
+      {
+        en: "Owners who want daily numbers without chasing registers",
+        ur: "وہ مالکان جو رجسٹروں کے پیچھے بھاگے بغیر روزانہ کے اعداد چاہتے ہیں",
+        ar: "الملاك الذين يريدون أرقام اليوم دون ملاحقة الدفاتر",
+      },
+    ],
+  },
+  {
     slug: "influnexa",
     category: "business",
     icon: "Megaphone",

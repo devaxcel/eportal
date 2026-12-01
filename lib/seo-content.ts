@@ -79,4 +79,13 @@ export const seoBySlug: Record<string, Seo> = {
       ar: { title: "MedCodeX: الترميز الطبي بالذكاء الاصطناعي وبحث السياسات | ePortal", description: "ابحث عن رموز التشخيص والإجراءات بلغة بسيطة، واحصل على اقتراحات بالذكاء الاصطناعي مع السياق، وأعدّ استفسارات الأطباء المطابقة للمعايير بسرعة.", keywords: "برنامج الترميز الطبي, ترميز طبي بالذكاء الاصطناعي, بحث رموز ICD-10, استفسار الطبيب, سياسات الترميز, MedCodeX" },
     },
   },
+  factorydesk: {
+    langs: {
+      en: { title: "FactoryDesk: Business Management Software for Manufacturers | ePortal", description: "Invoices, branch-wise stock, production batches, party ledgers, staff payroll and profit and loss in one system for factories and their outlets.", keywords: "factory management software, manufacturing ERP Pakistan, plastic factory software, stock and production software, party ledger, payroll software, FactoryDesk" },
+      ur: { title: "فیکٹری ڈیسک: مینوفیکچررز کے لیے بزنس مینجمنٹ سافٹ ویئر | ای پورٹل", description: "انوائس، برانچ کے مطابق اسٹاک، پروڈکشن بیچ، پارٹی لیجر، تنخواہ اور منافع و نقصان فیکٹریوں اور ان کے آؤٹ لیٹس کے لیے ایک ہی نظام میں۔", keywords: "فیکٹری مینجمنٹ سافٹ ویئر, مینوفیکچرنگ سافٹ ویئر پاکستان, پلاسٹک فیکٹری سافٹ ویئر, اسٹاک اور پروڈکشن, فیکٹری ڈیسک" },
+      es: { title: "FactoryDesk: software de gestión para fabricantes | ePortal", description: "Facturas, inventario por sucursal, lotes de producción, libros de clientes, nóminas y pérdidas y ganancias en un solo sistema para fábricas y sus puntos de venta.", keywords: "software de gestión de fábrica, ERP de fabricación, software para fábrica de plástico, inventario y producción, nómina, FactoryDesk" },
+      nl: { title: "FactoryDesk: bedrijfssoftware voor fabrikanten | ePortal", description: "Facturen, voorraad per vestiging, productiebatches, klantboekingen, salarissen en winst en verlies in één systeem voor fabrieken en hun verkooppunten.", keywords: "fabrieksbeheersoftware, ERP voor productie, software voor kunststoffabriek, voorraad en productie, salarisadministratie, FactoryDesk" },
+      ar: { title: "فاكتوري ديسك: برنامج إدارة الأعمال للمصنّعين | ePortal", description: "فواتير ومخزون حسب الفرع ودفعات إنتاج ودفاتر أطراف ورواتب وأرباح وخسائر في نظام واحد للمصانع ومنافذ بيعها.", keywords: "برنامج إدارة المصانع, نظام تخطيط موارد للتصنيع, برنامج مصنع بلاستيك, المخزون والإنتاج, برنامج رواتب, فاكتوري ديسك" },
+    },
+  },
 };

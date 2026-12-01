@@ -359,4 +359,44 @@ export const stories: Record<string, Story> = {
       },
     ],
   },
+
+  factorydesk: {
+    statement: {
+      en: "A factory runs on small numbers: a bag sold, a batch made, a cheque due. FactoryDesk keeps every one of them in the right place.",
+      ur: "فیکٹری چھوٹے چھوٹے اعداد پر چلتی ہے: ایک بوری فروخت ہوئی، ایک بیچ بنا، ایک چیک واجب الادا ہے۔ فیکٹری ڈیسک ہر عدد کو درست جگہ پر رکھتا ہے۔",
+      ar: "يعمل المصنع بأرقام صغيرة: كيس بِيع ودفعة أُنتجت وشيك مستحق. يحفظ فاكتوري ديسك كل رقم منها في مكانها الصحيح.",
+    },
+    before: [
+      { en: "Invoices, stock and cash kept in separate registers", ur: "انوائس، اسٹاک اور نقد الگ الگ رجسٹروں میں", ar: "الفواتير والمخزون والنقد في دفاتر منفصلة" },
+      { en: "Waiting for month end to know who owes what", ur: "کس پر کتنا واجب ہے، یہ جاننے کے لیے مہینے کے اختتام کا انتظار", ar: "انتظار نهاية الشهر لمعرفة من عليه كم" },
+      { en: "Salaries worked out by hand every month", ur: "ہر ماہ ہاتھ سے تنخواہ کا حساب", ar: "حساب الرواتب يدويًا كل شهر" },
+    ],
+    after: [
+      { en: "One system for sales, stock, production and accounts", ur: "سیلز، اسٹاک، پروڈکشن اور حسابات کے لیے ایک نظام", ar: "نظام واحد للمبيعات والمخزون والإنتاج والحسابات" },
+      { en: "Party ledgers and receivables always up to date", ur: "پارٹی لیجر اور وصولیاں ہمیشہ تازہ", ar: "دفاتر الأطراف والذمم محدّثة دائمًا" },
+      { en: "Salary sheets ready to print, with advances and deductions", ur: "ایڈوانس اور کٹوتیوں کے ساتھ پرنٹ کے لیے تیار تنخواہ شیٹس", ar: "كشوف رواتب جاهزة للطباعة مع السلف والخصومات" },
+    ],
+    faqs: [
+      {
+        q: { en: "Can we correct an invoice after it is issued?", ur: "کیا جاری ہونے کے بعد انوائس درست ہو سکتا ہے؟", ar: "هل يمكن تصحيح الفاتورة بعد إصدارها؟" },
+        a: { en: "Yes. The old invoice is cancelled and a new one is issued, and the price difference is recorded automatically, so the books always match.", ur: "جی ہاں۔ پرانا انوائس منسوخ ہوتا ہے اور نیا جاری ہوتا ہے، اور قیمت کا فرق خودکار طور پر درج ہوتا ہے، اس لیے حسابات ہمیشہ مطابقت رکھتے ہیں۔", ar: "نعم. تُلغى الفاتورة القديمة وتصدر فاتورة جديدة ويُسجَّل فرق السعر تلقائيًا، فتبقى الدفاتر متطابقة دائمًا." },
+      },
+      {
+        q: { en: "How does stock work between the factory and outlets?", ur: "فیکٹری اور آؤٹ لیٹس کے درمیان اسٹاک کیسے کام کرتا ہے؟", ar: "كيف يعمل المخزون بين المصنع والمنافذ؟" },
+        a: { en: "Stock is kept branch by branch. Outlets cannot sell more than they hold, while the factory can sell and dispatch before production is recorded. Stock never goes below zero.", ur: "اسٹاک ہر برانچ کا الگ رکھا جاتا ہے۔ آؤٹ لیٹس اپنے اسٹاک سے زیادہ فروخت نہیں کر سکتے، جبکہ فیکٹری پروڈکشن درج ہونے سے پہلے بھی فروخت اور ڈسپیچ کر سکتی ہے۔ اسٹاک کبھی صفر سے نیچے نہیں جاتا۔", ar: "يُحفظ المخزون لكل فرع على حدة. لا تستطيع المنافذ بيع أكثر مما تملك، بينما يستطيع المصنع البيع والإرسال قبل تسجيل الإنتاج. ولا ينزل المخزون عن الصفر." },
+      },
+      {
+        q: { en: "Is it only for plastic?", ur: "کیا یہ صرف پلاسٹک کے لیے ہے؟", ar: "هل هو للبلاستيك فقط؟" },
+        a: { en: "No. It was built for a plastic maker that also sells chemicals by the bag and by the kg, and it suits any manufacturer or trader with stock, credit customers and staff.", ur: "نہیں۔ یہ ایک پلاسٹک ساز کے لیے بنا جو کیمیکل بھی بوری اور کلو کے حساب سے بیچتا ہے، اور ہر اس مینوفیکچرر یا تاجر کے لیے موزوں ہے جس کے پاس اسٹاک، ادھار کے گاہک اور عملہ ہو۔", ar: "لا. بُني لمصنّع بلاستيك يبيع أيضًا الكيماويات بالكيس وبالكيلو، ويناسب أي مصنّع أو تاجر لديه مخزون وعملاء آجلون وموظفون." },
+      },
+      {
+        q: { en: "Who can see what?", ur: "کون کیا دیکھ سکتا ہے؟", ar: "من يستطيع رؤية ماذا؟" },
+        a: { en: "Every user gets a role and individual permissions, and can be locked to one branch. Every change is written to an audit trail.", ur: "ہر صارف کو رول اور انفرادی اجازتیں ملتی ہیں، اور اسے ایک برانچ تک محدود کیا جا سکتا ہے۔ ہر تبدیلی آڈٹ ٹریل میں درج ہوتی ہے۔", ar: "يحصل كل مستخدم على دور وصلاحيات فردية ويمكن تقييده بفرع واحد. وتُسجَّل كل تغييرات في سجل التدقيق." },
+      },
+      {
+        q: { en: "Is there a mobile app?", ur: "کیا موبائل ایپ ہے؟", ar: "هل يوجد تطبيق جوال؟" },
+        a: { en: "The system runs in any browser. Gate passes can also be checked with an Android QR scanner app.", ur: "نظام کسی بھی براؤزر میں چلتا ہے۔ گیٹ پاس اینڈرائیڈ کیو آر اسکینر ایپ سے بھی چیک کیے جا سکتے ہیں۔", ar: "يعمل النظام في أي متصفح. ويمكن أيضًا فحص تصاريح البوابة بتطبيق ماسح QR على أندرويد." },
+      },
+    ],
+  },
 };
