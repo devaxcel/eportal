@@ -25,8 +25,8 @@ async function loadSettings(): Promise<BookingSettings> {
   }
 }
 
-/** Availability settings. Cached for two minutes; saving them in the dashboard refreshes it at once. */
-export const getBookingSettings = unstable_cache(loadSettings, ["booking-settings-v1"], { tags: ["booking"], revalidate: 120 });
+/** Availability settings. Cached for an hour; saving them in the dashboard refreshes it at once. */
+export const getBookingSettings = unstable_cache(loadSettings, ["booking-settings-v1"], { tags: ["booking"], revalidate: 3600 });
 
 /** Confirmed bookings that have not finished yet, as busy intervals. */
 export async function getBusy(): Promise<Busy[]> {

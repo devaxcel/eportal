@@ -3,9 +3,23 @@
 import { usePathname } from "next/navigation";
 import { useEffect, useRef, type AnchorHTMLAttributes } from "react";
 
+/** The same page opened again in this tab within 30 minutes (reload, back button) is not counted twice. */
+function seenRecently(path: string): boolean {
+  try {
+    const key = `pv:${path}`;
+    const last = Number(sessionStorage.getItem(key) ?? 0);
+    if (Date.now() - last < 30 * 60 * 1000) return true;
+    sessionStorage.setItem(key, String(Date.now()));
+  } catch {
+    // storage blocked: count it
+  }
+  return false;
+}
+
 function send(kind: "view" | "whatsapp", ref = "") {
   try {
     if (navigator.doNotTrack === "1") return; // respect the browser's Do Not Track setting
+    if (kind === "view" && seenRecently(location.pathname)) return; // fewer server calls
     const body = JSON.stringify({ kind, path: location.pathname, lang: document.documentElement.lang, ref });
     // text/plain keeps this a "simple" request, so the browser sends it without a preflight
     if (!navigator.sendBeacon?.("/api/collect", new Blob([body], { type: "text/plain" }))) {
