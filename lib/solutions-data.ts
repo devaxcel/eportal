@@ -27,10 +27,10 @@ async function load(): Promise<Solution[]> {
 }
 
 /**
- * Published solutions in display order. Cached for an hour; publishing in the dashboard refreshes it (and every page) at once.
+ * Published solutions in display order. Cached for four hours; publishing in the dashboard refreshes it (and every page) at once.
  * Every page inherits this time, so a short one makes the whole site re-render often and uses server CPU.
  */
-export const getSolutions = unstable_cache(load, ["solutions-v1"], { tags: ["solutions"], revalidate: 3600 });
+export const getSolutions = unstable_cache(load, ["solutions-v1"], { tags: ["solutions"], revalidate: 14400 });
 
 export async function getSolution(slug: string): Promise<Solution | null> {
   return (await getSolutions()).find((s) => s.slug === slug) ?? null;
