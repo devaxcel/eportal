@@ -19,6 +19,8 @@ function seenRecently(path: string): boolean {
 function send(kind: "view" | "whatsapp", ref = "") {
   try {
     if (navigator.doNotTrack === "1") return; // respect the browser's Do Not Track setting
+    // Crawlers that run scripts (Googlebot, headless browsers) are never counted, so skip the server call altogether.
+    if (navigator.webdriver || /bot|crawl|spider|slurp|headless|lighthouse|pingdom|monitor|preview/i.test(navigator.userAgent)) return;
     if (kind === "view" && seenRecently(location.pathname)) return; // fewer server calls
     const body = JSON.stringify({ kind, path: location.pathname, lang: document.documentElement.lang, ref });
     // text/plain keeps this a "simple" request, so the browser sends it without a preflight
