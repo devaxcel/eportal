@@ -147,3 +147,15 @@ export function checkSchema(text: string): string | null {
     return "Not valid JSON: " + (e instanceof Error ? e.message : "parse error");
   }
 }
+
+/** Title, description, canonical and share tags for a plain page, so it does not inherit the home page's. */
+export function pageMetadata(lang: string, path: string, title: string, description: string) {
+  const images = [`${SITE_URL}/api/og`];
+  return {
+    title,
+    description,
+    alternates: { canonical: path },
+    openGraph: { type: "website" as const, siteName: "ePortal", title: `${title} | ePortal`, description, url: path, locale: lang, images },
+    twitter: { card: "summary_large_image" as const, title: `${title} | ePortal`, description, images },
+  };
+}

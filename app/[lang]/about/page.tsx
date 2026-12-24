@@ -7,11 +7,12 @@ import { CtaBand, PageHero, SectionHead } from "@/components/Section";
 import { CountUp, Reveal, Spot } from "@/components/motion";
 import { getSolutions } from "@/lib/solutions-data";
 import { href, isLang, T, tx, Tm } from "@/lib/i18n";
+import { pageMetadata } from "@/lib/seo";
 import { site } from "@/lib/site";
 
 export async function generateMetadata({ params }: { params: Promise<{ lang: string }> }) {
   const { lang } = await params;
-  return { title: Tm(lang, "About", "ہمارے بارے میں"), alternates: { canonical: "/about" } };
+  return pageMetadata(lang, "/about", Tm(lang, "About", "ہمارے بارے میں"), Tm(lang, "ePortal is built by AXCEL in Lahore. Meet the team's approach: start with the real workflow and keep the software simple.", "ای پورٹل لاہور میں ایکسل نے بنایا ہے۔ ہمارا طریقہ: حقیقی کام سے آغاز اور آسان سافٹ ویئر۔"));
 }
 
 export default async function AboutPage({ params }: { params: Promise<{ lang: string }> }) {

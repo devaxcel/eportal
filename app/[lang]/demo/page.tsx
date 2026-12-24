@@ -7,10 +7,11 @@ import { AdminDashboardMock, BrowserFrame } from "@/components/visuals";
 import { hubFaqs } from "@/lib/content";
 import { getBookingSettings } from "@/lib/booking-server";
 import { isLang, T, Tm } from "@/lib/i18n";
+import { pageMetadata } from "@/lib/seo";
 
 export async function generateMetadata({ params }: { params: Promise<{ lang: string }> }) {
   const { lang } = await params;
-  return { title: Tm(lang, "Request a Demo", "ڈیمو حاصل کریں"), alternates: { canonical: "/demo" } };
+  return pageMetadata(lang, "/demo", Tm(lang, "Request a Demo", "ڈیمو حاصل کریں"), Tm(lang, "Request a free 30 minute ePortal demo. See the platform that fits your school or business and get a clear plan and price.", "ای پورٹل کے مفت 30 منٹ ڈیمو کی درخواست کریں۔ اپنے اسکول یا کاروبار کے لیے موزوں پلیٹ فارم، واضح منصوبہ اور قیمت دیکھیں۔"));
 }
 
 export default async function DemoPage({ params }: { params: Promise<{ lang: string }> }) {

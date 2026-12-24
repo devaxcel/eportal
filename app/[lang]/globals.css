@@ -190,7 +190,7 @@ body {
 .site-loader {
   position: fixed; inset: 0; z-index: 9999; display: grid; place-items: center; overflow: hidden;
   background: #fff;
-  animation: loader-out 0.55s cubic-bezier(0.7, 0, 0.2, 1) 1.25s forwards;
+  animation: loader-out 0.25s cubic-bezier(0.7, 0, 0.2, 1) 0.4s forwards;
 }
 .site-loader__glow {
   position: absolute; width: 60vmax; height: 60vmax; border-radius: 50%;
@@ -198,13 +198,13 @@ body {
   animation: loader-glow 2.4s ease-in-out infinite;
 }
 .site-loader__center { position: relative; display: grid; justify-items: center; gap: 1.1rem; }
-.site-loader__mark { position: relative; width: 6.5rem; height: 6.5rem; display: grid; place-items: center; animation: loader-pop 0.6s cubic-bezier(0.2, 0.9, 0.3, 1.3) both; }
+.site-loader__mark { position: relative; width: 6.5rem; height: 6.5rem; display: grid; place-items: center; animation: loader-pop 0.3s cubic-bezier(0.2, 0.9, 0.3, 1.3) both; }
 .site-loader__ring { position: absolute; inset: 0; width: 100%; height: 100%; transform: rotate(-90deg); }
 .site-loader__track { fill: none; stroke: var(--color-brand-100); stroke-width: 4; }
 .site-loader__arc {
   fill: none; stroke: var(--color-brand-500); stroke-width: 4; stroke-linecap: round;
   stroke-dasharray: 340; stroke-dashoffset: 340; transform-origin: 60px 60px;
-  animation: loader-arc 1.15s cubic-bezier(0.5, 0, 0.2, 1) 0.1s forwards;
+  animation: loader-arc 0.4s cubic-bezier(0.5, 0, 0.2, 1) forwards;
 }
 .site-loader__e {
   display: grid; place-items: center; width: 4.1rem; height: 4.1rem; border-radius: 1.1rem;
@@ -213,9 +213,9 @@ body {
   box-shadow: 0 14px 34px -10px rgba(47, 94, 81, 0.55);
   animation: loader-breathe 1.6s ease-in-out infinite;
 }
-.site-loader__word { font-size: 1.7rem; font-weight: 800; letter-spacing: -0.02em; color: #000; animation: loader-rise 0.6s ease 0.25s both; }
-.site-loader__bar { width: 8.5rem; height: 3px; border-radius: 3px; background: var(--color-brand-100); overflow: hidden; animation: loader-rise 0.6s ease 0.35s both; }
-.site-loader__bar span { display: block; height: 100%; border-radius: 3px; background: var(--color-brand-500); transform-origin: left; animation: loader-fill 1.1s cubic-bezier(0.4, 0, 0.2, 1) 0.1s both; }
+.site-loader__word { font-size: 1.7rem; font-weight: 800; letter-spacing: -0.02em; color: #000; animation: loader-rise 0.25s ease 0.05s both; }
+.site-loader__bar { width: 8.5rem; height: 3px; border-radius: 3px; background: var(--color-brand-100); overflow: hidden; animation: loader-rise 0.25s ease 0.1s both; }
+.site-loader__bar span { display: block; height: 100%; border-radius: 3px; background: var(--color-brand-500); transform-origin: left; animation: loader-fill 0.4s cubic-bezier(0.4, 0, 0.2, 1) both; }
 [dir="rtl"] .site-loader__bar span { transform-origin: right; }
 
 @keyframes loader-out { to { opacity: 0; transform: translateY(-3%); visibility: hidden; pointer-events: none; } }

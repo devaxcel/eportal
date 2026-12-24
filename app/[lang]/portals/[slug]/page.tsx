@@ -7,6 +7,7 @@ import { CtaBand, FaqList, SectionHead } from "@/components/Section";
 import { Reveal, Spot } from "@/components/motion";
 import { faqs, portals, ui } from "@/lib/content";
 import { href, isLang, locales, T, tx, Tm } from "@/lib/i18n";
+import { pageMetadata } from "@/lib/seo";
 
 export const generateStaticParams = () =>
   locales.flatMap((lang) => portals.map((p) => ({ lang, slug: p.slug })));
@@ -14,7 +15,7 @@ export const generateStaticParams = () =>
 export async function generateMetadata({ params }: { params: Promise<{ lang: string; slug: string }> }) {
   const { lang, slug } = await params;
   const p = portals.find((x) => x.slug === slug);
-  return { title: p ? Tm(lang, p.name.en, p.name.ur) : "Portal", alternates: { canonical: `/portals/${slug}` } };
+  return p ? pageMetadata(lang, `/portals/${slug}`, Tm(lang, p.name.en, p.name.ur), Tm(lang, p.tagline.en, p.tagline.ur)) : { title: "Portal" };
 }
 
 export default async function PortalPage({ params }: { params: Promise<{ lang: string; slug: string }> }) {

@@ -3,10 +3,11 @@ import { SolutionColumns } from "@/components/SolutionColumns";
 import { CtaBand, PageHero, SectionHead, ServiceCtas } from "@/components/Section";
 import { Reveal } from "@/components/motion";
 import { isLang, T, Tm } from "@/lib/i18n";
+import { pageMetadata } from "@/lib/seo";
 
 export async function generateMetadata({ params }: { params: Promise<{ lang: string }> }) {
   const { lang } = await params;
-  return { title: Tm(lang, "Solutions", "حل"), alternates: { canonical: "/solutions" } };
+  return pageMetadata(lang, "/solutions", Tm(lang, "Solutions", "حل"), Tm(lang, "Browse every ePortal platform: school management, point of sale, factory management, website sales chat, driving school bookings and more.", "ای پورٹل کے تمام پلیٹ فارمز دیکھیں: اسکول مینجمنٹ، پوائنٹ آف سیل، فیکٹری مینجمنٹ، ویب سائٹ سیلز چیٹ، ڈرائیونگ اسکول بکنگ اور مزید۔"));
 }
 
 export default async function SolutionsPage({ params }: { params: Promise<{ lang: string }> }) {

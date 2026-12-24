@@ -7,10 +7,11 @@ import { CtaBand, FaqList, PageHero, SectionHead } from "@/components/Section";
 import { Reveal } from "@/components/motion";
 import { faqs, portals, ui } from "@/lib/content";
 import { href, isLang, T, tx, Tm } from "@/lib/i18n";
+import { pageMetadata } from "@/lib/seo";
 
 export async function generateMetadata({ params }: { params: Promise<{ lang: string }> }) {
   const { lang } = await params;
-  return { title: Tm(lang, "Portals", "پورٹلز"), alternates: { canonical: "/portals" } };
+  return pageMetadata(lang, "/portals", Tm(lang, "Portals", "پورٹلز"), Tm(lang, "SchoolDesk portals for admins, teachers, parents and students. Each role sees what it needs, on web and mobile, in English or Urdu.", "ایڈمن، اساتذہ، والدین اور طلبہ کے لیے اسکول ڈیسک پورٹلز۔ ہر کردار کو اپنی ضرورت کی چیزیں، ویب اور موبائل پر، اردو یا انگریزی میں۔"));
 }
 
 export default async function PortalsPage({ params }: { params: Promise<{ lang: string }> }) {

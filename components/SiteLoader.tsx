@@ -1,5 +1,5 @@
 /**
- * Welcome loader shown for about a second on a full page load. Pure CSS: it fades itself out
+ * Welcome loader shown for about half a second on a full page load. Pure CSS: it fades itself out
  * even if scripts are slow or blocked, never covers the page afterwards, and is skipped for
  * people who prefer reduced motion. The page content is already in the HTML, so search engines
  * and screen readers are not affected.

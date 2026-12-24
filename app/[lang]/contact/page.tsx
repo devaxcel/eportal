@@ -5,11 +5,12 @@ import { FaqList, PageHero, SectionHead } from "@/components/Section";
 import { Reveal, Spot } from "@/components/motion";
 import { hubFaqs } from "@/lib/content";
 import { isLang, T, tx, Tm } from "@/lib/i18n";
+import { pageMetadata } from "@/lib/seo";
 import { site } from "@/lib/site";
 
 export async function generateMetadata({ params }: { params: Promise<{ lang: string }> }) {
   const { lang } = await params;
-  return { title: Tm(lang, "Contact", "رابطہ"), alternates: { canonical: "/contact" } };
+  return pageMetadata(lang, "/contact", Tm(lang, "Contact", "رابطہ"), Tm(lang, "Call, email or message ePortal in Lahore about a demo, a custom portal, a business website or support. We reply within one working day.", "ڈیمو، کسٹم پورٹل، کاروباری ویب سائٹ یا سپورٹ کے لیے لاہور میں ای پورٹل سے رابطہ کریں۔ ہم ایک کاروباری دن میں جواب دیتے ہیں۔"));
 }
 
 export default async function ContactPage({ params }: { params: Promise<{ lang: string }> }) {
