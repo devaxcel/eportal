@@ -613,10 +613,10 @@ export const rows: [string, string, string, string][] = [
   "جميع حلول ePortal في مكان واحد"
  ],
  [
-  "From running a school to hiring a trainer, selling in a shop or automating reports, each platform is built around a real workflow.",
-  "Desde dirigir una escuela hasta contratar a un entrenador, vender en una tienda o automatizar informes, cada plataforma se basa en un flujo de trabajo real.",
-  "Of u nu een school runt, een trainer inhuurt, in een winkel verkoopt of rapporten automatiseert: elk platform is gebouwd rond een echte workflow.",
-  "من إدارة مدرسة إلى توظيف مدرّب أو البيع في متجر أو أتمتة التقارير، كل منصة مبنية حول سير عمل حقيقي."
+  "From running a school to running a factory, selling in a shop or hiring creators, each platform is built around a real workflow.",
+  "Desde dirigir una escuela hasta gestionar una fábrica, vender en una tienda o contratar creadores, cada plataforma se construye en torno a un flujo de trabajo real.",
+  "Of u nu een school runt, een fabriek leidt, in een winkel verkoopt of creators inhuurt: elk platform is gebouwd rond een echte workflow.",
+  "من إدارة مدرسة إلى تشغيل مصنع أو البيع في متجر أو توظيف صنّاع المحتوى، كل منصة مبنية حول سير عمل حقيقي."
  ],
  [
   "Our approach",
@@ -739,10 +739,10 @@ export const rows: [string, string, string, string][] = [
   "يُفتح طلبك في واتساب أو تطبيق البريد جاهزًا للإرسال."
  ],
  [
-  "Smart platforms for schools, fitness, healthcare, sales and retail, built in Lahore by AXCEL.",
-  "Plataformas inteligentes para escuelas, fitness, salud, ventas y comercio, creadas en Lahore por AXCEL.",
-  "Slimme platforms voor onderwijs, fitness, gezondheidszorg, verkoop en retail, gebouwd in Lahore door AXCEL.",
-  "منصات ذكية للمدارس واللياقة والرعاية الصحية والمبيعات والتجزئة، من تطوير AXCEL في لاهور."
+  "Smart platforms for schools, healthcare, business and retail, built in Lahore by AXCEL.",
+  "Plataformas inteligentes para escuelas, salud, empresas y comercio, creadas en Lahore por AXCEL.",
+  "Slimme platforms voor onderwijs, gezondheidszorg, bedrijven en retail, gebouwd in Lahore door AXCEL.",
+  "منصات ذكية للمدارس والرعاية الصحية والشركات وتجارة التجزئة، طورتها AXCEL في لاهور."
  ],
  [
   "Behind every record is a child. Behind every child is a family that trusts you with their future. We built ePortal so your school can give them its full attention.",
@@ -1513,16 +1513,16 @@ export const rows: [string, string, string, string][] = [
   "منصات ذكية لـ"
  ],
  [
-  "schools, fitness, healthcare, sales and retail",
-  "escuelas, fitness, salud, ventas y comercio",
-  "onderwijs, fitness, gezondheidszorg, verkoop en retail",
-  "المدارس واللياقة والرعاية الصحية والمبيعات والتجزئة"
+  "schools, healthcare, business and retail",
+  "escuelas, salud, empresas y comercio",
+  "onderwijs, gezondheidszorg, bedrijven en retail",
+  "المدارس والرعاية الصحية والشركات وتجارة التجزئة"
  ],
  [
-  "ePortal brings together the software people rely on every day: run a school, hire a trainer, code medical records with AI, automate sales or run your shop.",
-  "ePortal reúne el software en el que la gente confía cada día: dirigir una escuela, contratar a un entrenador, codificar historiales médicos con IA, automatizar ventas o gestionar su tienda.",
-  "ePortal brengt de software samen waar mensen dagelijks op vertrouwen: een school runnen, een trainer inhuren, medische dossiers coderen met AI, verkoop automatiseren of uw winkel beheren.",
-  "يجمع ePortal البرمجيات التي يعتمد عليها الناس كل يوم: إدارة مدرسة، أو توظيف مدرّب، أو ترميز السجلات الطبية بالذكاء الاصطناعي، أو أتمتة المبيعات، أو إدارة متجرك."
+  "ePortal brings together the software people rely on every day: run a school, manage a factory, code medical records with AI, automate sales or run your shop.",
+  "ePortal reúne el software del que la gente depende cada día: dirigir una escuela, gestionar una fábrica, codificar historiales médicos con IA, automatizar las ventas o llevar su tienda.",
+  "ePortal brengt de software samen waar mensen dagelijks op vertrouwen: een school runnen, een fabriek beheren, medische dossiers coderen met AI, verkoop automatiseren of uw winkel beheren.",
+  "يجمع ePortal البرمجيات التي يعتمد عليها الناس يوميًا: أدر مدرسة، أو أدر مصنعًا، أو رمّز السجلات الطبية بالذكاء الاصطناعي، أو أتمت المبيعات، أو أدر متجرك."
  ],
  [
   "Our solutions",
@@ -3685,16 +3685,16 @@ export const rows: [string, string, string, string][] = [
   "أدِر مدرسة أو كلية من مكان واحد."
  ],
  [
-  "Health and fitness",
-  "Salud y fitness",
-  "Gezondheid en fitness",
-  "الصحة واللياقة"
+  "Health",
+  "Salud",
+  "Gezondheid",
+  "الصحة"
  ],
  [
-  "Train smarter and code medical records faster.",
-  "Entrene mejor y codifique historiales médicos más rápido.",
-  "Train slimmer en codeer medische dossiers sneller.",
-  "تدرّب بذكاء وارمّز السجلات الطبية بسرعة أكبر."
+  "Code medical records faster.",
+  "Codifique historiales médicos más rápido.",
+  "Codeer medische dossiers sneller.",
+  "رمّز السجلات الطبية بشكل أسرع."
  ],
  [
   "Business tools",

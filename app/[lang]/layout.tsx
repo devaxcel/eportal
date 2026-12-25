@@ -34,8 +34,8 @@ export async function generateMetadata({ params }: { params: Promise<{ lang: str
   const names = (await getSolutions()).map((s) => s.name.en).join(", ");
   const title = Tm(
     lang,
-    "ePortal | Smart platforms for schools, fitness, healthcare, sales and retail",
-    "ای پورٹل | اسکول، فٹنس، صحت، سیلز اور ریٹیل کے لیے سمارٹ پلیٹ فارمز",
+    "ePortal | Smart platforms for schools, healthcare, business and retail",
+    "ای پورٹل | اسکول، صحت، کاروبار اور ریٹیل کے لیے سمارٹ پلیٹ فارمز",
   );
   const description = Tm(lang, `${names}: smart platforms built in Lahore.`, "لاہور میں تیار کردہ سمارٹ پلیٹ فارمز: اسکول ڈیسک اور مزید۔");
   return {
@@ -45,8 +45,8 @@ export async function generateMetadata({ params }: { params: Promise<{ lang: str
     title: {
       default: Tm(
         lang,
-        "ePortal | Smart platforms for schools, fitness, healthcare, sales and retail",
-        "ای پورٹل | اسکول، فٹنس، صحت، سیلز اور ریٹیل کے لیے سمارٹ پلیٹ فارمز",
+        "ePortal | Smart platforms for schools, healthcare, business and retail",
+        "ای پورٹل | اسکول، صحت، کاروبار اور ریٹیل کے لیے سمارٹ پلیٹ فارمز",
       ),
       template: "%s | ePortal",
     },

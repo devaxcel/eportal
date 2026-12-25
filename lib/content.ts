@@ -863,7 +863,7 @@ export const hubFaqs: { q: L; a: L }[] = [
 
 export const categories: { key: Solution["category"]; title: L; caption: L }[] = [
   { key: "education", title: { en: "Education", ur: "تعلیم" }, caption: { en: "Run a school or college from one place.", ur: "اسکول یا کالج ایک ہی جگہ سے چلائیں۔" } },
-  { key: "health", title: { en: "Health and fitness", ur: "صحت اور فٹنس" }, caption: { en: "Train smarter and code medical records faster.", ur: "بہتر ٹریننگ اور تیز میڈیکل کوڈنگ۔" } },
+  { key: "health", title: { en: "Health", ur: "صحت" }, caption: { en: "Code medical records faster.", ur: "تیز میڈیکل کوڈنگ۔" } },
   { key: "business", title: { en: "Business tools", ur: "کاروباری ٹولز" }, caption: { en: "Workflows, reports and sales that run themselves.", ur: "ورک فلو، رپورٹس اور سیلز جو خود چلیں۔" } },
   { key: "retail", title: { en: "Retail and mobility", ur: "ریٹیل اور موبیلٹی" }, caption: { en: "Sell in store and run a driving school.", ur: "دکان پر فروخت کریں اور ڈرائیونگ اسکول چلائیں۔" } },
 ];

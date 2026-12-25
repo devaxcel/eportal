@@ -46,16 +46,16 @@ export async function HubHero({ lang }: { lang: Lang }) {
           </Reveal>
           <Reveal delay={0.08}>
             <h1 className="mt-6 text-4xl font-extrabold tracking-tight sm:text-5xl lg:text-[3.4rem] lg:leading-[1.08]">
-              {T(lang, "Smart platforms for", "اسکولوں، فٹنس، صحت، سیلز اور ریٹیل کے لیے")}{" "}
-              <span className="text-gradient">{T(lang, "schools, fitness, healthcare, sales and retail", "سمارٹ پلیٹ فارمز")}</span>
+              {T(lang, "Smart platforms for", "اسکولوں، صحت، کاروبار اور ریٹیل کے لیے")}{" "}
+              <span className="text-gradient">{T(lang, "schools, healthcare, business and retail", "سمارٹ پلیٹ فارمز")}</span>
             </h1>
           </Reveal>
           <Reveal delay={0.16}>
             <p className="mt-6 max-w-xl text-lg text-white/75">
               {T(
                 lang,
-                "ePortal brings together the software people rely on every day: run a school, hire a trainer, code medical records with AI, automate sales or run your shop.",
-                "ای پورٹل وہ سافٹ ویئر یکجا کرتا ہے جس پر لوگ روزانہ بھروسا کرتے ہیں: اسکول چلائیں، ٹرینر ہائر کریں، اے آئی سے میڈیکل کوڈنگ کریں، سیلز خودکار بنائیں یا اپنی دکان چلائیں۔",
+                "ePortal brings together the software people rely on every day: run a school, manage a factory, code medical records with AI, automate sales or run your shop.",
+                "ای پورٹل وہ سافٹ ویئر یکجا کرتا ہے جس پر لوگ روزانہ بھروسا کرتے ہیں: اسکول چلائیں، فیکٹری سنبھالیں، اے آئی سے میڈیکل کوڈنگ کریں، سیلز خودکار بنائیں یا اپنی دکان چلائیں۔",
               )}
             </p>
           </Reveal>

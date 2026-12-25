@@ -19,7 +19,7 @@ export default async function SolutionsPage({ params }: { params: Promise<{ lang
       <PageHero
         eyebrow={T(lang, "Solutions", "حل")}
         title={T(lang, "All ePortal solutions in one place", "ای پورٹل کے تمام حل ایک جگہ")}
-        sub={T(lang, "From running a school to hiring a trainer, selling in a shop or automating reports, each platform is built around a real workflow.", "اسکول چلانے سے لے کر ٹرینر ہائر کرنے، دکان چلانے یا رپورٹس خودکار بنانے تک، ہر پلیٹ فارم حقیقی طریقہ کار پر بنایا گیا ہے۔")}
+        sub={T(lang, "From running a school to running a factory, selling in a shop or hiring creators, each platform is built around a real workflow.", "اسکول چلانے سے لے کر فیکٹری چلانے، دکان چلانے یا کرییٹرز ہائر کرنے تک، ہر پلیٹ فارم حقیقی طریقہ کار پر بنایا گیا ہے۔")}
       />
 
       <section className="container-x py-16">

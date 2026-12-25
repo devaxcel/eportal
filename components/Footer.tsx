@@ -14,7 +14,7 @@ export async function Footer({ lang }: { lang: Lang }) {
         <div>
           <Logo light />
           <p className="mt-4 max-w-sm text-sm leading-relaxed text-white/65">
-            {T(lang, "Smart platforms for schools, fitness, healthcare, sales and retail, built in Lahore by AXCEL.", "اسکولوں، فٹنس، صحت، سیلز اور ریٹیل کے لیے سمارٹ پلیٹ فارمز، لاہور میں ایکسل کے تیار کردہ۔")}
+            {T(lang, "Smart platforms for schools, healthcare, business and retail, built in Lahore by AXCEL.", "اسکولوں، صحت، کاروبار اور ریٹیل کے لیے سمارٹ پلیٹ فارمز، لاہور میں ایکسل کے تیار کردہ۔")}
           </p>
         </div>
 
