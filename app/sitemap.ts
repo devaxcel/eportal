@@ -4,7 +4,7 @@ import { getSolutions } from "@/lib/solutions-data";
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const solutions = await getSolutions();
-  const pages = ["", "/solutions", "/custom-portal", "/business-website", "/about", "/contact", "/demo", "/portals"];
+  const pages = ["", "/solutions", "/custom-portal", "/business-website", "/about", "/contact", "/demo", "/portals", "/privacy", "/terms"];
   const paths = [...pages, ...solutions.map((s) => `/solutions/${s.slug}`)];
 
   return paths.map((path) => ({

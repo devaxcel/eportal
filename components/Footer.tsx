@@ -68,6 +68,10 @@ export async function Footer({ lang }: { lang: Lang }) {
           <p>
             © {new Date().getFullYear()} {site.name}. {tx(ui.rights, lang)}
           </p>
+          <p className="flex gap-4">
+            <Link href={href(lang, "/privacy")} className="hover:text-white">{T(lang, "Privacy Policy", "رازداری کی پالیسی")}</Link>
+            <Link href={href(lang, "/terms")} className="hover:text-white">{T(lang, "Terms of Use", "استعمال کی شرائط")}</Link>
+          </p>
           <p>
             {tx(ui.poweredBy, lang)}{" "}
             <a href={site.companyUrl} className="font-semibold text-white/80 hover:text-white" target="_blank" rel="noopener noreferrer">
