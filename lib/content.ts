@@ -827,8 +827,8 @@ export const hubFaqs: { q: L; a: L }[] = [
   {
     q: { en: "What does ePortal offer?", ur: "ای پورٹل کیا پیش کرتا ہے؟" },
     a: {
-      en: "ePortal is a family of platforms built by AXCEL in Lahore: SchoolDesk for schools and colleges, TrainerBook for hiring personal trainers, ApproveFlow for enterprise workflows and documents, ReportRelay for automated reports, MedCodeX for faster medical coding, LessonBook for driving schools, instructors and learners, LeadChat for website sales chat and lead automation, and SaleDesk for retail point of sale.",
-      ur: "ای پورٹل لاہور میں ایکسل کے بنائے ہوئے پلیٹ فارمز کا خاندان ہے: اسکولوں اور کالجوں کے لیے اسکول ڈیسک، پرسنل ٹرینر ہائر کرنے کے لیے ٹرینر بک، انٹرپرائز ورک فلو اور دستاویزات کے لیے اپروو فلو، خودکار رپورٹس کے لیے رپورٹ ریلے، اے آئی کی مدد سے میڈیکل کوڈنگ کے لیے میڈ کوڈ ایکس، ڈرائیونگ اسکولوں، انسٹرکٹرز اور سیکھنے والوں کے لیے لیسن بک، ویب سائٹ پر سیلز چیٹ اور لیڈ آٹومیشن کے لیے لیڈ چیٹ، اور ریٹیل کے لیے سیل ڈیسک۔",
+      en: "ePortal is a family of platforms built by AXCEL in Lahore: SchoolDesk for schools and colleges, ApproveFlow for enterprise workflows and documents, MedCodeX for faster medical coding, LessonBook for driving schools, LeadChat for website sales chat, SaleDesk for retail point of sale, FactoryDesk for manufacturers, SmartInvoice for invoicing, Shorten URL for links and QR codes, and Influnexa for finding and hiring creators. We also build custom portals and business websites.",
+      ur: "ای پورٹل لاہور میں ایکسل کے بنائے ہوئے پلیٹ فارمز کا خاندان ہے: اسکولوں اور کالجوں کے لیے اسکول ڈیسک، ورک فلو اور دستاویزات کے لیے اپروو فلو، تیز میڈیکل کوڈنگ کے لیے میڈ کوڈ ایکس، ڈرائیونگ اسکولوں کے لیے لیسن بک، ویب سائٹ سیلز چیٹ کے لیے لیڈ چیٹ، ریٹیل کے لیے سیل ڈیسک، مینوفیکچررز کے لیے فیکٹری ڈیسک، انوائسنگ کے لیے SmartInvoice، لنکس اور کیو آر کوڈز کے لیے Shorten URL، اور کرییٹرز تلاش اور ہائر کرنے کے لیے انفلونیکسا۔ ہم کسٹم پورٹلز اور کاروباری ویب سائٹس بھی بناتے ہیں۔",
     },
   },
   {

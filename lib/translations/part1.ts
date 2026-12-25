@@ -109,10 +109,10 @@ export const rows: [string, string, string, string][] = [
   "بدأنا مع المدارس، واستمعنا إلى المديرين وأمناء الصندوق والمعلمين الذين كانوا يغرقون في السجلات وجداول البيانات. لم يكونوا بحاجة إلى مزيد من الميزات، بل إلى عمل أقل."
  ],
  [
-  "So we built SchoolDesk around real days in a real school. Today the same approach powers TrainerBook, ApproveFlow, ReportRelay, MedCodeX, LessonBook, LeadChat and SaleDesk: start with the real workflow, keep it simple.",
-  "Así que creamos SchoolDesk en torno a días reales en una escuela real. Hoy el mismo enfoque impulsa TrainerBook, ApproveFlow, ReportRelay, MedCodeX, LessonBook, LeadChat y SaleDesk: empezar por el flujo de trabajo real y mantenerlo simple.",
-  "Daarom bouwden we SchoolDesk rond echte dagen op een echte school. Vandaag drijft dezelfde aanpak TrainerBook, ApproveFlow, ReportRelay, MedCodeX, LessonBook, LeadChat en SaleDesk aan: begin bij de echte workflow en houd het eenvoudig.",
-  "لذلك بنينا SchoolDesk حول أيام حقيقية في مدرسة حقيقية. واليوم يقوم النهج نفسه بتشغيل TrainerBook وApproveFlow وReportRelay وMedCodeX وLessonBook وLeadChat وSaleDesk: نبدأ بسير العمل الحقيقي ونبقيه بسيطًا."
+  "So we built SchoolDesk around real days in a real school. Today the same approach powers every ePortal platform: start with the real workflow, keep it simple.",
+  "Así que creamos SchoolDesk en torno a días reales en una escuela real. Hoy el mismo enfoque impulsa todas las plataformas de ePortal: empezar por el flujo de trabajo real y mantenerlo simple.",
+  "Daarom bouwden we SchoolDesk rond echte dagen op een echte school. Vandaag drijft dezelfde aanpak elk ePortal-platform aan: begin bij de echte workflow en houd het eenvoudig.",
+  "لذلك بنينا SchoolDesk حول أيام حقيقية في مدرسة حقيقية. واليوم يقوم النهج نفسه بتشغيل كل منصات ePortal: نبدأ بسير العمل الحقيقي ونبقيه بسيطًا."
  ],
  [
   "What we stand for",
@@ -3619,10 +3619,10 @@ export const rows: [string, string, string, string][] = [
   "ماذا يقدّم ePortal؟"
  ],
  [
-  "ePortal is a family of platforms built by AXCEL in Lahore: SchoolDesk for schools and colleges, TrainerBook for hiring personal trainers, ApproveFlow for enterprise workflows and documents, ReportRelay for automated reports, MedCodeX for faster medical coding, LessonBook for driving schools, instructors and learners, LeadChat for website sales chat and lead automation, and SaleDesk for retail point of sale.",
-  "ePortal es una familia de plataformas creada por AXCEL en Lahore: SchoolDesk para escuelas y colegios, TrainerBook para contratar entrenadores personales, ApproveFlow para flujos de trabajo y documentos empresariales, ReportRelay para informes automáticos, MedCodeX para una codificación médica más rápida, LessonBook para autoescuelas, instructores y alumnos, LeadChat para chat de ventas web y automatización de contactos, y SaleDesk para punto de venta minorista.",
-  "ePortal is een familie van platforms, gebouwd door AXCEL in Lahore: SchoolDesk voor scholen en colleges, TrainerBook voor het inhuren van personal trainers, ApproveFlow voor bedrijfsworkflows en documenten, ReportRelay voor geautomatiseerde rapporten, MedCodeX voor snellere medische codering, LessonBook voor rijscholen, instructeurs en leerlingen, LeadChat voor verkoopchat op websites en leadautomatisering, en SaleDesk voor retailkassa's.",
-  "ePortal عائلة من المنصات طورتها AXCEL في لاهور: SchoolDesk للمدارس والكليات، وTrainerBook لتوظيف المدربين الشخصيين، وApproveFlow لسير العمل والمستندات المؤسسية، وReportRelay للتقارير الآلية، وMedCodeX لترميز طبي أسرع، وLessonBook لمدارس القيادة والمدربين والمتعلمين، وLeadChat لدردشة المبيعات على المواقع وأتمتة العملاء المحتملين، وSaleDesk لنقاط البيع في التجزئة."
+  "ePortal is a family of platforms built by AXCEL in Lahore: SchoolDesk for schools and colleges, ApproveFlow for enterprise workflows and documents, MedCodeX for faster medical coding, LessonBook for driving schools, LeadChat for website sales chat, SaleDesk for retail point of sale, FactoryDesk for manufacturers, SmartInvoice for invoicing, Shorten URL for links and QR codes, and Influnexa for finding and hiring creators. We also build custom portals and business websites.",
+  "ePortal es una familia de plataformas creada por AXCEL en Lahore: SchoolDesk para escuelas y colegios, ApproveFlow para flujos de trabajo y documentos, MedCodeX para codificación médica más rápida, LessonBook para autoescuelas, LeadChat para chat de ventas web, SaleDesk para punto de venta, FactoryDesk para fabricantes, SmartInvoice para facturación, Shorten URL para enlaces y códigos QR, e Influnexa para encontrar y contratar creadores. También creamos portales a medida y sitios web para empresas.",
+  "ePortal is een familie van platforms, gebouwd door AXCEL in Lahore: SchoolDesk voor scholen en colleges, ApproveFlow voor workflows en documenten, MedCodeX voor snellere medische codering, LessonBook voor rijscholen, LeadChat voor verkoopchat op websites, SaleDesk voor kassa's, FactoryDesk voor fabrikanten, SmartInvoice voor facturen, Shorten URL voor links en QR-codes, en Influnexa om creators te vinden en in te huren. We bouwen ook portalen op maat en bedrijfswebsites.",
+  "ePortal عائلة من المنصات طورتها AXCEL في لاهور: SchoolDesk للمدارس والكليات، وApproveFlow لسير العمل والمستندات، وMedCodeX لترميز طبي أسرع، وLessonBook لمدارس القيادة، وLeadChat لدردشة المبيعات على المواقع، وSaleDesk لنقاط البيع، وFactoryDesk للمصنّعين، وSmartInvoice للفواتير، وShorten URL للروابط ورموز QR، وInflunexa للعثور على صنّاع المحتوى وتوظيفهم. كما نبني بوابات مخصصة ومواقع للشركات."
  ],
  [
   "Do I need to use more than one platform?",
